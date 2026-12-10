@@ -1,0 +1,6 @@
+Model,MAE (MW),RMSE (MW),R2,Accuracy (%)
+Linear Regression,3.6215,4.5875,0.9284,99.2006
+Decision Tree,3.0216,4.3322,0.9361,99.3338
+Random Forest,2.4177,3.4478,0.9596,99.4664
+Gradient Boosting,2.7172,3.6876,0.9537,99.4002
+Neural Network,3.4486,4.4004,0.9341,99.2403
